@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.sqlite3*
+Documents17/
+cards.json
+.env*
+*.exe
+*.zip
+.venv/
